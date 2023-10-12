@@ -5,12 +5,13 @@ Hierbij leg je uit wat je code doet of waarom je die code hebt.
 Ik gebruik het vooral voor mijzelf om duidelijk aan te geven wat het stukje code doet en wat het is. 
 Het helpt ook met het zoeken in je code.
 
-Attribut
+##Attribute
 Gebruik id's niet zomaar en te vaak. Gebruik een class voor styling dat vaker gaat gebruiken en id iets specifiek wat je maar een keer gaat gebruiken.
 
 ## General Formatting
+Gebruik een nieuwe regel voor elk block, lijst of ander element. Dit maakt mijn code overzichtelijk.
+![image](https://github.com/RukiyaTossou/the-client-website/assets/114156045/0b698a1d-fc85-4463-82cb-bef13a04e5d8)
 
-Use a new line for every block, list, or table element, and indent every such child element.
 
 
 Shorthand Properties
