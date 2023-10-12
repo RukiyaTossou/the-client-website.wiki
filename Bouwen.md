@@ -1,6 +1,6 @@
 # code conventies
 
-1.white lines Comments 
+## white lines Comments 
 Hierbij leg je uit wat je code doet of waarom je die code hebt.
 Ik gebruik het vooral voor mijzelf om duidelijk aan te geven wat het stukje code doet en wat het is. 
 Het helpt ook met het zoeken in je code.
